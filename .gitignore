@@ -1,4 +1,15 @@
-node_modules/
-.env
-*.log
+# Ignore OS files
 .DS_Store
+Thumbs.db
+
+# Ignore logs and temp files
+*.log
+*.tmp
+cache/
+sessions/
+
+# Ignore environment files
+*.env
+
+# Ignore node_modules in frontend if using Node
+school-management-frontend/node_modules/
